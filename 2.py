@@ -381,7 +381,7 @@ def train_models_core(_X, _y, _df_encoded):
         "Logistic Regression": LogisticRegression(max_iter=1000, random_state=42),
         "SVM": SVC(probability=True, random_state=42),
         "Decision Tree": DecisionTreeClassifier(random_state=42),
-        "XGBoost": XGBClassifier(eval_metric='logloss', random_state=42)
+        "XGBoost": XGBClassifier(eval_metric='logloss', random_state=42, n_jobs=1)
     }
 
     # Stage 1: Initial grid search
