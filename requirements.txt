@@ -31,7 +31,7 @@ pyparsing
 python-dateutil>=2.9.0
 pytz>=2023.3
 requests
-scikit-learn>=1.6
+scikit-learn==1.8.0
 scipy>=1.11
 seaborn
 six
